@@ -1,0 +1,25 @@
+ document.getElementById("travel_article_button").addEventListener('click', function() {
+    window.location.href = 'travel_artical.html'; 
+  });
+
+ document.getElementById("home_button").addEventListener('click', function() {
+    window.location.href = 'index.php';
+  });
+
+ document.getElementById("reviews_button").addEventListener('click', function() {
+    window.location.href = 'https://maps.app.goo.gl/jEujX5Jh31XjiNMs5';
+  });
+
+ document.getElementById("blog_button").addEventListener("click", function() {
+    window.location.href = "https://lisakile.blogspot.com/";
+})
+
+ document.getElementById("menu_button").addEventListener("click", function() {
+    window.location.href = "menu.html";
+}) 
+
+ document.getElementById("tour_button").addEventListener("click", function() {
+    window.location.href = "tour.php";
+ })
+
+
