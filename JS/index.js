@@ -3,7 +3,7 @@
   });
 
  document.getElementById("home_button").addEventListener('click', function() {
-    window.location.href = 'index.php';
+    window.location.href = 'index.html';
   });
 
  document.getElementById("reviews_button").addEventListener('click', function() {
@@ -19,7 +19,7 @@
 }) 
 
  document.getElementById("tour_button").addEventListener("click", function() {
-    window.location.href = "tour.php";
+    window.location.href = "tour.html";
  })
 
 
